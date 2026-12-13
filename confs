@@ -26,5 +26,5 @@ aether://?protocol=masque&scan=turbo&ip=v4&transport=h2&sni=chatgpt.com&fingerpr
 aether://?protocol=masque&scan=turbo&ip=v4&transport=h2&sni=grok.com&fingerprint=firefox&psiphon=chain&psiphon_mode=auto&region=NL#Aether%20-%20Netherlands%20%F0%9F%87%B3%F0%9F%87%B1%20-%20mci
 aether://?protocol=masque&scan=turbo&ip=v4&transport=h2&sni=grok.com&psiphon=chain&psiphon_mode=auto&region=CH#Aether%20-%20Switzerland%20%F0%9F%87%A8%F0%9F%87%AD%20-%20mci
 aether://?protocol=masque&scan=turbo&ip=v4&transport=h2&sni=grok.com&psiphon=chain&psiphon_mode=auto&region=US#Aether%20-%20United%20States%20%F0%9F%87%BA%F0%9F%87%B8%20-%20mci
-aether://?protocol=masque&scan=turbo&ip=both&transport=h2&sni=grok.com&fingerprint=firefox#Aether%20Only%20-%20mciy
+aether://?protocol=masque&scan=turbo&ip=both&transport=h2&sni=grok.com&fingerprint=firefox#Aether%20Only%20-%20mciy656577777
 aether://?protocol=masque&scan=turbo&ip=v4&transport=h2&sni=grok.com&fingerprint=firefox&psiphon=chain&psiphon_mode=auto&region=DE#Aether%20-%20Germany%20%F0%9F%87%A9%F0%9F%87%AA%20-%20mci
