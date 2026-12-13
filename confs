@@ -1,0 +1,2 @@
+aether://?protocol=mim&scan=balanced&ip=v4&transport=h2&sni=grok.com&outer=162.159.199.158%3A443&inner=162.159.199.121%3A443&psiphon=chain&psiphon_mode=auto&region=DE#For%20Chat%20Gpt%20Location%20German
+aether://?protocol=mim&scan=balanced&ip=v4&transport=h2&sni=grok.com&outer=162.159.199.127%3A443&inner=162.159.199.152%3A443#All%20Application
